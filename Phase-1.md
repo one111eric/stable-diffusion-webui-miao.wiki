@@ -1,8 +1,8 @@
-## Phase 1 intro
+### Phase 1 intro
 Following our discussions and evaluations, we have decided to proceed cautiously and break Phase 1 down into several MVP stories. This approach will make development easier and help us get more familiar with the webui while also preventing unknown bugs.
 
 
-## MVP 1
+### MVP 1
 ![MVP 1](https://user-images.githubusercontent.com/11896037/223666019-c384d5c4-cdd7-4cd3-b6bc-62357b411466.png)
 
 * After reviewing several tutorials on YouTube, I noticed how users often interact with the Web UI and what their primary goals and tasks are.
@@ -15,7 +15,7 @@ Following our discussions and evaluations, we have decided to proceed cautiously
 * Therefore, moving the library to the top will increase user awareness and reduce the frequency and distance of scrolling for making adjustments when creating images. Additionally, placing the "Generate" button closer to the result when the panel is open can be beneficial.
 * Renaming it to "model and network library" can make more sense to users who are not familiar with SD yet.
 
-## MVP 2
+### MVP 2
 ![MVP 2](https://user-images.githubusercontent.com/11896037/223666568-36b1b0cf-ecde-494e-b229-f1a51aa270d6.png)
 * Our objective with MVP 2 is to improve the user experience of the T2I Generation Options.
 * While the original UI works, users can find it frustrating to understand what each control is doing due to the lack of organization. We plan to reorganize and layout the UI and components in a way that makes more sense to the users.
