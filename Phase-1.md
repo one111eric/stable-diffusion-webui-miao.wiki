@@ -1,4 +1,4 @@
-Phase 1 intro## 
+## Phase 1 intro
 Following our discussions and evaluations, we have decided to proceed cautiously and break Phase 1 down into several MVP stories. This approach will make development easier and help us get more familiar with the webui while also preventing unknown bugs.
 
 ![MVP 1](https://user-images.githubusercontent.com/11896037/223665631-3892c042-5710-45ff-a6cf-279aae0d2597.png)
