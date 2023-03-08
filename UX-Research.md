@@ -11,7 +11,6 @@ There are numerous tutorials on using the SD-WebUI available on YouTube, and we 
 
 Observing the usage of SD-webui by video creators has been incredibly helpful in developing the main user stories and tasks and initiates my research.
 
-
 ### Personas
 ![MacBook Air - 2](https://user-images.githubusercontent.com/11896037/223645290-07742d98-cff3-4a21-a5ff-71216a955a4b.png)
 
@@ -20,3 +19,7 @@ Observing the usage of SD-webui by video creators has been incredibly helpful in
 
 ### Journey map
 ![MacBook Air - 3](https://user-images.githubusercontent.com/11896037/223645306-9e69ee38-c1e6-4eda-bae5-babd836de82c.png)
+
+### Initial Wireframe
+
+![wf](https://user-images.githubusercontent.com/11896037/223659868-2d09f869-63dc-4320-85d6-699ee1ce884d.png)
