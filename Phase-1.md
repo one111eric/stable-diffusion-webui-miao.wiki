@@ -1,5 +1,9 @@
-Phase 1 intro
+Phase 1 intro## 
+Following our discussions and evaluations, we have decided to proceed cautiously and break Phase 1 down into several MVP stories. This approach will make development easier and help us get more familiar with the webui while also preventing unknown bugs.
 
+![MVP 1](https://user-images.githubusercontent.com/11896037/223665631-3892c042-5710-45ff-a6cf-279aae0d2597.png)
+
+MVP 1
 * After reviewing several tutorials on YouTube, I noticed how users often interact with the Web UI and what their primary goals and tasks are.
 * During this phase, the top priority is to organize all the components in a way that makes them more intuitive and aligned with the main use cases and user stories. This will significantly enhance the usability of the interface. Moving the libraries to the top is a critical improvement that will have a huge impact on the overall usability.
 * Firstly, users need to be aware of the existence of “extra networks”. This is the most commonly reported usability issue across various sources and tutorials.
