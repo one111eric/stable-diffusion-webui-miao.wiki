@@ -9,4 +9,6 @@ Research materials https://github.com/one111eric/stable-diffusion-webui-miao/wik
 Phase 1 materials https://github.com/one111eric/stable-diffusion-webui-miao/wiki/Phase-1
 
 ## Phase 2
-...
+Phase 2 materials https://github.com/one111eric/stable-diffusion-webui-miao/wiki/Phase-2
+
+upcoming...
