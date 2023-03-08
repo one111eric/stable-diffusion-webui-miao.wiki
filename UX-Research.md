@@ -1,8 +1,7 @@
-
-Current Sitemap
+### Current Sitemap
 ![MacBook Air - 5](https://user-images.githubusercontent.com/11896037/223645325-c79d2566-0512-41c5-ba66-3076c61e496b.png)
 
-Design Principles
+### Design Principles
 ![MacBook Air - 6](https://user-images.githubusercontent.com/11896037/223645330-895f9059-97e5-4d9c-b772-904f06672d8f.png)
 
 ***
