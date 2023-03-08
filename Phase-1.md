@@ -12,6 +12,8 @@ Following our discussions and evaluations, we have decided to proceed cautiously
 * Furthermore, the name "extra networks" is not ideal because it includes checkpoint models, which are actually required and not extra. This can create confusion.
 * Therefore, moving the library to the top will increase user awareness and reduce the frequency and distance of scrolling for making adjustments when creating images. Additionally, placing the "Generate" button closer to the result when the panel is open can be beneficial.
 * Renaming it to "model and network library" can make more sense to users who are not familiar with SD yet.
+
+
 ![MVP 1](https://user-images.githubusercontent.com/11896037/223666019-c384d5c4-cdd7-4cd3-b6bc-62357b411466.png)
 
 ### MVP 2
@@ -19,4 +21,6 @@ Following our discussions and evaluations, we have decided to proceed cautiously
 * While the original UI works, users can find it frustrating to understand what each control is doing due to the lack of organization. We plan to reorganize and layout the UI and components in a way that makes more sense to the users.
 * To achieve this, we will break down the options and controls into clear and concise subsections. We will align them with a unified style and provide a clearer label and visual indication for users to understand what each option does.
 * This will not only improve the usability of the interface but also increase the potential for feature upgrades in the future.
+
+
 ![MVP 2](https://user-images.githubusercontent.com/11896037/223666568-36b1b0cf-ecde-494e-b229-f1a51aa270d6.png)
