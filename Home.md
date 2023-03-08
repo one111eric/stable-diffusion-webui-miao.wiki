@@ -6,7 +6,7 @@ Stable Diffusion's AI painting model is sought-after, but its use of command pro
 Research materials https://github.com/one111eric/stable-diffusion-webui-miao/wiki/UX-Research
 
 ## Phase 1
-
+Phase 1 materials https://github.com/one111eric/stable-diffusion-webui-miao/wiki/Phase-1
 
 ## Phase 2
 ...
