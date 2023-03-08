@@ -21,5 +21,6 @@ Observing the usage of SD-webui by video creators has been incredibly helpful in
 ![MacBook Air - 3](https://user-images.githubusercontent.com/11896037/223645306-9e69ee38-c1e6-4eda-bae5-babd836de82c.png)
 
 ### Initial Wireframe
+![wf](https://user-images.githubusercontent.com/11896037/223660353-2674363c-320f-4d40-bcbf-56e4312f5a5c.png)
 
-![wf](https://user-images.githubusercontent.com/11896037/223659868-2d09f869-63dc-4320-85d6-699ee1ce884d.png)
+
