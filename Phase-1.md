@@ -15,7 +15,7 @@ Following our discussions and evaluations, we have decided to proceed cautiously
 
 ![MVP 01](https://user-images.githubusercontent.com/11896037/224040465-d4fd0cdb-b715-4e49-9418-edb9da8ed561.png)
 
-### MVP 1.1 (discarded)
+## MVP 1.1 (discarded)
 _* After we learned the original project structure we decided to make some tweaks based on MVP1. To maximize impact and prevent potential unknown risks at the lowest cost._
 _* Since the Library (extra networks) button is hardcoded into the "first-raw", we cannot simply swap its position without having to rewrite the entire thing. After a re-evaluation, we have decided to keep it in the first-raw for MVP1 and instead attempt to integrate the "extra-network" tabs into the same row.._
 
