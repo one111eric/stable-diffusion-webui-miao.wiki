@@ -35,7 +35,7 @@ Following our discussions and evaluations, we have decided to proceed cautiously
 
 ![MVP 04](https://user-images.githubusercontent.com/11896037/224041810-644bc486-bba3-4dbf-95c4-aee599866e17.png)
 
-# MVP3 
+# MVP 3  
 * In MVP3 we are planning to add a new feature that enhances the usability of the library and solves the problem that users are frustrated with adding notes for each model installed in the library.
 * Reorder tabs - Based on research from civitai.com, the checkpoint model remains the most popular, followed by Lora. Additionally, the checkpoint model is required to be loaded first in order to start generating. As such, it should be placed at the forefront of all other models.
 * Adding a textbox for users to take notes on each model would be extremely helpful. This feature would allow users to record important information about their own trained models, different versions of the same model, models with specific keywords, or based on certain versions.
@@ -43,7 +43,7 @@ Following our discussions and evaluations, we have decided to proceed cautiously
 
 ![MVP 05](https://user-images.githubusercontent.com/11896037/224042045-9e594ddb-add8-4978-a5d2-1234c4a73cf3.png)
 
-# MVP4
+# MVP 4
 * Adding a different view to the library in order to save space.
 * Under discussion and still working on it
 
