@@ -6,14 +6,17 @@ Stable Diffusion is sought-after, but its use of command prompt creates a barrie
 
 ### Initial UX Research
 Initial Research materials
+
 https://github.com/one111eric/stable-diffusion-webui-miao/wiki/UX-Research
 
 ### Phase 1
 UX research, design assets and materials for phase 1 
+
 https://github.com/one111eric/stable-diffusion-webui-miao/wiki/Phase-1
 
 ### Phase 2
 UX research, design assets and materials for phase 2 
+
 https://github.com/one111eric/stable-diffusion-webui-miao/wiki/Phase-2
 
 ### Phase 3
